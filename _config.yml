@@ -76,7 +76,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "/assets/images/pawnj.jpg" # Open Graph/Twitter default site image
+og_image                 : "/assets/images/Gemini_Generated_Image_3anykm3anykm3any.jpeg" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -95,7 +95,7 @@ analytics:
 # Site Author
 author:
   name             : *name # *name is a YAML reference pointing to the &anchor earlier
-  avatar           : "/assets/images/pawnj.jpg"
+  avatar           : "/assets/images/Gemini_Generated_Image_3anykm3anykm3any.jpeg"
   bio              : "Just another *boring*, *nerdy* Full Stack Developer"
   location         : "Seoul, South Korea"
   email            :
