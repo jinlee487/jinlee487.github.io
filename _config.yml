@@ -21,6 +21,9 @@ title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : &name "Jay Lee"  # &name is a YAML anchor which can be *referenced later
 description              : &description "Developer blog for porfolios, projects, resume, algorithm, aws and other studies"
+# NOTE (2026-12-28): the custom domain jleecode.dev is no longer registered, so the
+# CNAME file was removed and the site is served from the default GitHub Pages URL.
+# To use a custom domain again, register it, re-add CNAME, and update `url` below.
 url                      : "https://jinlee487.github.io"
 baseurl                  : "/"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
