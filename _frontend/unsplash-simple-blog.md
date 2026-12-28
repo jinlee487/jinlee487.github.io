@@ -30,13 +30,7 @@ layout: raw-page
         <h1 class = "banner-title">
           <span>Jay.</span> Unsplash Image
         </h1>
-        <p>every photos & images you want to search</p>
-        <form>
-          <input type = "text" class = "search-input" placeholder="find your images . . .">
-          <button type = "button" class = "search-btn" id = "search-btn">
-            <i class = "fas fa-search"></i>
-          </button>
-        </form>
+        <p>a simple photo gallery</p>
       </div>
     </div>
   </header>
@@ -45,8 +39,8 @@ layout: raw-page
   <section class = "design" id = "design">
     <div class = "container">
       <div class = "title">
-        <h2>Random photos & images</h2>
-        <p>Random photos & images on Unsplash</p>
+        <h2>Photos & images</h2>
+        <p>Click a photo to enlarge it</p>
       </div>
       <div class = "design-content">
         <!-- item -->
@@ -66,9 +60,6 @@ layout: raw-page
   </section>
   <br>
   <br>
-  <div class = "design-btns">
-    <button id = "design-item-add-btn"><i class = "fas fa-plus"></i></button>
-  </div>
   <div class = "image-details">
     <!-- image close btn -->
     <button type = "button" class = "btn image-close-btn" id = "image-close-btn">
@@ -92,7 +83,7 @@ layout: raw-page
             <p>Software Development is my passion</p>
           </div>
           <p>I am a passionate software developer looking for new job opportunities! This is my personal vanilla javascript project.</p>
-          <p>The purpose of this project is to practice vanilla javascript, CSS and HTML. Unsplash has many stock photos available for developers to use. The search API allows users to search for images much easier.</p>
+          <p>The purpose of this project is to practice vanilla javascript, CSS and HTML. It originally used the Unsplash search API and now shows a fixed set of images, so that no API key is exposed.</p>
         </div>
       </div>
     </div>

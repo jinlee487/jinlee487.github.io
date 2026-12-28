@@ -60,13 +60,16 @@ function createNote(noteItem){
     div.classList.add('note-item');
     div.setAttribute('data-id', noteItem.id);
     div.innerHTML = `
-        <h3>${noteItem.title}</h3>
-        <p>${noteItem.content}</p>
+        <h3></h3>
+        <p></p>
         <button type = "button" class = "btn delete-note-btn">
         <span><i class = "fas fa-trash"></i></span>
         Remove
         </button>
     `;
+    // textContent, so that HTML typed into a note is shown as text and never runs
+    div.querySelector('h3').textContent = noteItem.title;
+    div.querySelector('p').textContent = noteItem.content;
     noteListDiv.appendChild(div);
 }
 

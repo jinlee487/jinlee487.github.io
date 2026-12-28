@@ -15,9 +15,9 @@ class Joke {
 }
 function jokePrevHander(){
     j = jokeHistory[--currentIdx];
-    document.getElementById('category').innerHTML = j.category;
-    document.getElementById('setup').innerHTML = j.setup;
-    document.getElementById('delivery').innerHTML = j.delivery;
+    document.getElementById('category').textContent = j.category;
+    document.getElementById('setup').textContent = j.setup;
+    document.getElementById('delivery').textContent = j.delivery;
     if(currentIdx === 0) prevJokeBtn.style.display = "none";
     genJokeBtn.innerHTML ="Next Joke";
 }
@@ -27,9 +27,9 @@ function jokeGenHandler(){
         currentIdx++;
     } else {
         j = jokeHistory[++currentIdx];
-        document.getElementById('category').innerHTML = j.category;
-        document.getElementById('setup').innerHTML = j.setup;
-        document.getElementById('delivery').innerHTML = j.delivery;
+        document.getElementById('category').textContent = j.category;
+        document.getElementById('setup').textContent = j.setup;
+        document.getElementById('delivery').textContent = j.delivery;
     }
     if(currentIdx !== 0) prevJokeBtn.style.display = "inline";
     if(jokeHistory.length-1===currentIdx) genJokeBtn.innerHTML = "New Joke";
@@ -48,9 +48,9 @@ function jokeGenApi(){
             jokeDelivery = data.delivery;
         }
         jokeHistory.push(new Joke(data.category,joke,jokeDelivery));
-        document.getElementById('category').innerHTML = data.category;
-        document.getElementById('setup').innerHTML = joke;
-        document.getElementById('delivery').innerHTML = jokeDelivery;
+        document.getElementById('category').textContent = data.category;
+        document.getElementById('setup').textContent = joke;
+        document.getElementById('delivery').textContent = jokeDelivery;
     });
 }
 jokeGenHandler();
